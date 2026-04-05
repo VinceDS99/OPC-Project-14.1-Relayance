@@ -30,7 +30,6 @@ git clone https://github.com/OpenClassrooms-Student-Center/relayance-kotlin.git
 ### Ouvrir dans Android Studio
 
 Lancez Android Studio et choisissez "Open an existing Android Studio project". Naviguez jusqu'au dossier cloné et ouvrez-le.
-
 Compiler et exécuter
 
 Assurez-vous qu'un dispositif Android ou un émulateur est configuré. Compilez et exécutez l'application via Android Studio avec le bouton 'Run'.
